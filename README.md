@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Rishil Patel | MERN Portfolio
 
 A dark, responsive developer portfolio for Rishil Patel, built with React and Vite. The site presents a MERN-focused introduction, skills, services, featured work, detailed case studies, contact information, and social links.
@@ -100,3 +101,6 @@ The generated production files are written to `dist/`.
 - Location: Gujarat, India
 - GitHub: [Rishil-patel](https://github.com/Rishil-patel)
 - Instagram: [@\_.rishil](https://www.instagram.com/_.rishil/)
+=======
+# Rishil_Protfolio
+>>>>>>> 882f942590d648258843ceff73a12ba8e54e938a
