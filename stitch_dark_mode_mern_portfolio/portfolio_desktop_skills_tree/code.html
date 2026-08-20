@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Architect of Logic | MERN Stack Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "background": "#0b1326",
+                "on-primary": "#00354a",
+                "on-tertiary": "#233143",
+                "tertiary-container": "#a3b2c7",
+                "tertiary-fixed-dim": "#b9c8de",
+                "surface-dim": "#0b1326",
+                "secondary": "#c0c1ff",
+                "on-secondary-container": "#b0b2ff",
+                "on-tertiary-container": "#364557",
+                "surface-tint": "#7bd0ff",
+                "secondary-fixed": "#e1e0ff",
+                "on-surface": "#dae2fd",
+                "inverse-surface": "#dae2fd",
+                "surface-bright": "#31394d",
+                "on-background": "#dae2fd",
+                "primary-fixed-dim": "#7bd0ff",
+                "inverse-on-surface": "#283044",
+                "surface-container": "#171f33",
+                "on-secondary": "#1000a9",
+                "on-secondary-fixed": "#07006c",
+                "error-container": "#93000a",
+                "outline": "#87929a",
+                "on-tertiary-fixed-variant": "#39485a",
+                "surface": "#0b1326",
+                "surface-container-lowest": "#060e20",
+                "tertiary-fixed": "#d4e4fa",
+                "primary-container": "#38bdf8",
+                "on-primary-fixed": "#001e2c",
+                "tertiary": "#becee4",
+                "on-secondary-fixed-variant": "#2f2ebe",
+                "surface-container-low": "#131b2e",
+                "inverse-primary": "#00668a",
+                "primary-fixed": "#c4e7ff",
+                "secondary-container": "#3131c0",
+                "secondary-fixed-dim": "#c0c1ff",
+                "surface-container-highest": "#2d3449",
+                "on-error-container": "#ffdad6",
+                "surface-variant": "#2d3449",
+                "on-primary-fixed-variant": "#004c69",
+                "on-surface-variant": "#bdc8d1",
+                "error": "#ffb4ab",
+                "on-tertiary-fixed": "#0d1c2d",
+                "primary": "#8ed5ff",
+                "on-primary-container": "#004965",
+                "outline-variant": "#3e484f",
+                "on-error": "#690005",
+                "surface-container-high": "#222a3d"
+            },
+            "fontFamily": {
+                "body-lg": ["Inter"],
+                "caption": ["Inter"],
+                "code-label": ["JetBrains Mono"],
+                "display-lg": ["Inter"],
+                "body-md": ["Inter"],
+                "headline-sm": ["Inter"],
+                "display-lg-mobile": ["Inter"],
+                "headline-md": ["Inter"]
+            },
+            "fontSize": {
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "caption": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                "code-label": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+                "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: #020617; /* Base obsidian */
+            scroll-behavior: smooth;
+        }
+        .glass-card {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(142, 213, 255, 0.3);
+            box-shadow: 0 0 30px rgba(142, 213, 255, 0.05);
+            transform: translateY(-4px);
+        }
+        .neo-gradient-text {
+            background: linear-gradient(to right, #8ed5ff, #c0c1ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .code-glow {
+            text-shadow: 0 0 10px rgba(142, 213, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="text-on-surface selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-white/5 shadow-sm">
+<div class="flex justify-between items-center max-w-[1200px] mx-auto px-6 h-16">
+<div class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">
+                Architect of Logic
+            </div>
+<div class="hidden md:flex gap-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-code-label text-code-label" href="#home">Home</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors font-code-label text-code-label" href="#about">About</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors font-code-label text-code-label" href="#services">Services</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors font-code-label text-code-label" href="#projects">Projects</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors font-code-label text-code-label" href="#contact">Contact</a>
+</div>
+<button class="bg-primary text-on-primary-container px-6 py-2 rounded-lg font-code-label text-code-label font-bold scale-95 active:scale-90 transition-transform hover:bg-primary/90">
+                Resume
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-16 overflow-hidden" id="home">
+<div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12 items-center relative z-10">
+<div class="md:col-span-8 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary font-code-label text-caption uppercase tracking-widest">
+<span class="material-symbols-outlined text-[14px]">terminal</span>
+                    Full-Stack MERN Developer
+                </div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface leading-tight">
+                    Architect of <span class="neo-gradient-text">Logic</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    I engineer high-performance, scalable web ecosystems where technical precision meets creative intuition. Specializing in the MERN stack to deliver robust digital experiences.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="px-8 py-4 bg-gradient-to-r from-primary to-secondary text-on-primary font-bold rounded-lg text-center hover:shadow-[0_0_20px_rgba(142,213,255,0.4)] transition-all" href="#projects">
+                        View Projects
+                    </a>
+<a class="px-8 py-4 border border-outline-variant text-on-surface-variant font-bold rounded-lg text-center hover:border-primary hover:text-primary transition-all" href="#contact">
+                        Contact Me
+                    </a>
+</div>
+</div>
+<div class="hidden md:block md:col-span-4">
+<div class="glass-card p-6 rounded-xl border-primary/20 relative overflow-hidden group">
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary/10 rounded-full blur-3xl group-hover:bg-primary/20 transition-all"></div>
+<pre class="font-code-label text-code-label text-primary/80 overflow-hidden leading-relaxed"><span class="text-secondary">const</span> <span class="text-on-surface">developer</span> = {
+  name: <span class="text-tertiary">"Logic"</span>,
+  stack: [<span class="text-tertiary">"M"</span>, <span class="text-tertiary">"E"</span>, <span class="text-tertiary">"R"</span>, <span class="text-tertiary">"N"</span>],
+  vision: <span class="text-tertiary">"Scalability"</span>,
+  status: <span class="text-tertiary">"Coding"</span>
+};
+
+<span class="text-secondary">while</span> (innovating) {
+  developer.build();
+}
+                    </pre>
+</div>
+</div>
+</div>
+</section><section class="py-[120px] bg-surface relative overflow-hidden" id="skills">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(circle_at_50%_0%,rgba(142,213,255,0.05)_0%,transparent_50%)] pointer-events-none"></div>
+<div class="max-w-[1200px] mx-auto px-6 relative z-10">
+<!-- Header -->
+<div class="flex justify-center mb-20">
+<div class="glass-card px-12 py-4 rounded-lg border-primary/30 shadow-[0_0_20px_rgba(142,213,255,0.1)]">
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-[0.2em] uppercase">My Skills</h2>
+</div>
+</div>
+<!-- Tree Structure -->
+<div class="relative">
+<!-- Central Vertical Line -->
+<div class="absolute left-1/2 top-0 bottom-0 w-px bg-outline-variant/30 -translate-x-1/2 hidden md:block"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 relative">
+<!-- Left Branch -->
+<div class="space-y-8 relative">
+<div class="absolute top-0 right-0 w-1/2 h-px bg-outline-variant/30 hidden md:block -translate-y-12"></div>
+<div class="flex flex-wrap justify-center md:justify-end gap-3">
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">HTML</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">CSS</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Javascript</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">React</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Next JS</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Zustand</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Tailwind CSS</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Framer Motion</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">DOM</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Unit Test</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Performance Optimize</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">SSR</span>
+</div>
+</div>
+<!-- Right Branch -->
+<div class="space-y-8 relative">
+<div class="absolute top-0 left-0 w-1/2 h-px bg-outline-variant/30 hidden md:block -translate-y-12"></div>
+<div class="flex flex-wrap justify-center md:justify-start gap-3">
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Node</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Bun</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Express</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Rest API</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Zod Validation</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">JWT/OAuth</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">SQL</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Postgres</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Prisma ORM</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">DB Modeling</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Stripe Payments</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Grid (Unconnected) -->
+<div class="mt-24 pt-12 border-t border-outline-variant/10">
+<div class="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Javascript</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Typescript</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Python</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Go</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">React Native</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Git</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Github</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Linux</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Wordpress</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">VPS</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Vercel</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">UX/UI Design</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Product Design</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Figma</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Adobe XD</span>
+<span class="px-4 py-2 rounded-lg border border-outline-variant/20 bg-surface-container-low text-on-surface-variant font-code-label text-caption uppercase">Wireframe</span>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-[120px] bg-surface-container-lowest" id="about">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-square rounded-2xl overflow-hidden glass-card p-2 border-primary/10">
+<div class="w-full h-full rounded-xl bg-cover bg-center" data-alt="A professional, dark-themed portrait of a software engineer in a high-tech studio environment. The lighting is dramatic and moody, featuring cool blue and soft indigo highlights that reflect off glass surfaces. The engineer is looking thoughtfully toward the future, surrounded by floating holographic data displays and lines of code. The overall style is futuristic and tech-minimalist, consistent with an obsidian and slate color palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBt_xGDs_W6DiOMFrQZttK2LK9UjojEj32jfhc9K9aL_3UFjLg6y93UEePjLcc9vbMjwee1tk8ZSTn_iLpF2_V2B84NzVXZNJ32v45gCkgAfV2HKVsyq6ZG-81pU0pfwnokW8YTyqYvWdX5jTpXSsobnaBteWuxoUCFiwkCm7oRJil4Vywq5_dIeX5YE4sTO5BXzqOn8zcb0dAxLthC-vRlCSWZcvS8IddV6eL-ngo-Zj-GK1wR-IPa')"></div>
+</div>
+<div class="absolute -bottom-6 -right-6 glass-card p-6 rounded-xl hidden sm:block">
+<div class="font-display-lg text-headline-md text-primary font-bold">5+</div>
+<div class="font-caption text-caption text-on-surface-variant uppercase tracking-tighter">Years Experience</div>
+</div>
+</div>
+<div class="space-y-8">
+<div class="space-y-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">Engineering Digital Experiences</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                            With a deep-rooted passion for structural integrity in code, I specialize in architecting full-stack applications that don't just work—they excel. My approach blends the reliability of MongoDB with the flexibility of React, ensuring every project is as scalable as it is visually stunning.
+                        </p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-card p-4 rounded-lg border-primary/5">
+<div class="font-code-label text-code-label text-primary flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-[18px]">database</span> MongoDB
+                            </div>
+<div class="h-1.5 w-full bg-white/5 rounded-full">
+<div class="h-full bg-primary rounded-full" style="width: 90%"></div>
+</div>
+</div>
+<div class="glass-card p-4 rounded-lg border-primary/5">
+<div class="font-code-label text-code-label text-primary flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-[18px]">api</span> Express.js
+                            </div>
+<div class="h-1.5 w-full bg-white/5 rounded-full">
+<div class="h-full bg-primary rounded-full" style="width: 85%"></div>
+</div>
+</div>
+<div class="glass-card p-4 rounded-lg border-primary/5">
+<div class="font-code-label text-code-label text-primary flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-[18px]">rebase_edit</span> React.js
+                            </div>
+<div class="h-1.5 w-full bg-white/5 rounded-full">
+<div class="h-full bg-primary rounded-full" style="width: 95%"></div>
+</div>
+</div>
+<div class="glass-card p-4 rounded-lg border-primary/5">
+<div class="font-code-label text-code-label text-primary flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-[18px]">code</span> Node.js
+                            </div>
+<div class="h-1.5 w-full bg-white/5 rounded-full">
+<div class="h-full bg-primary rounded-full" style="width: 88%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-[120px]" id="services">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">Specialized Services</h2>
+<div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Frontend -->
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[32px]">desktop_windows</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Frontend Development</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Crafting intuitive, responsive, and high-performance user interfaces using React and Tailwind CSS.
+                    </p>
+<ul class="text-left w-full space-y-2 font-code-label text-code-label text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="text-primary">•</span> Single Page Applications</li>
+<li class="flex items-center gap-2"><span class="text-primary">•</span> Modern State Management</li>
+<li class="flex items-center gap-2"><span class="text-primary">•</span> Motion &amp; Interactivity</li>
+</ul>
+</div>
+<!-- Backend -->
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[32px]">storage</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Backend Architecture</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Building secure, scalable API infrastructures and managing complex data with Node.js and MongoDB.
+                    </p>
+<ul class="text-left w-full space-y-2 font-code-label text-code-label text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="text-secondary">•</span> RESTful &amp; GraphQL APIs</li>
+<li class="flex items-center gap-2"><span class="text-secondary">•</span> Database Schema Design</li>
+<li class="flex items-center gap-2"><span class="text-secondary">•</span> Serverless Microservices</li>
+</ul>
+</div>
+<!-- Fullstack -->
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center group border-primary/20 bg-primary/5">
+<div class="w-16 h-16 rounded-2xl bg-tertiary-container/20 flex items-center justify-center text-tertiary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[32px]">hub</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Full-stack Solutions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        End-to-end product development, from conceptual wireframing to cloud-native deployment.
+                    </p>
+<ul class="text-left w-full space-y-2 font-code-label text-code-label text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="text-tertiary">•</span> Enterprise SaaS Platforms</li>
+<li class="flex items-center gap-2"><span class="text-tertiary">•</span> Cloud Infrastructure (AWS)</li>
+<li class="flex items-center gap-2"><span class="text-tertiary">•</span> Performance Optimization</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-[120px] bg-surface-container-low" id="projects">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="space-y-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">Featured Projects</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+                        A curated selection of logic-driven applications designed for scale and performance.
+                    </p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-grid-gutter">
+<!-- Project 1 -->
+<div class="group relative glass-card rounded-2xl overflow-hidden">
+<div class="aspect-video relative overflow-hidden">
+<div class="absolute inset-0 bg-surface/50 group-hover:bg-surface/10 transition-colors z-10"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A clean, minimalist UI dashboard for a task management application. The interface features obsidian cards, neon cyan progress bars, and elegant sans-serif typography. Dark mode aesthetics dominate, with subtle light leaks from the corners and a sophisticated blur effect on the sidebar navigation. The overall mood is productive, modern, and high-fidelity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCo_EVTr6WHsOXKS_WQfHyOeV6VmD7oIfdmSOsztomIzrDmDr_0LWdeeMjgaYW6huT8xKii62tEyhoQilnHfxh0H95GZDszPtyVvhHcIHh3QkTAts1O6GdXx83FuSvv5xje-ih7GbVI8Juk0bcPYEi38plKOSQ7k38olf-UOtNV9l_HAbtu8LM3lwX9P9vHmp__JykQdnz4RvGLCbsZWkQvozgRSTqgtZ7MdQW303k3LHTmY4ce4yak')"></div>
+<div class="absolute top-4 left-4 z-20 flex gap-2">
+<span class="px-3 py-1 rounded-full bg-background/80 backdrop-blur-md font-code-label text-[10px] text-primary border border-primary/20">REACT</span>
+<span class="px-3 py-1 rounded-full bg-background/80 backdrop-blur-md font-code-label text-[10px] text-primary border border-primary/20">NODE.JS</span>
+</div>
+</div>
+<div class="p-8 space-y-4">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">DevFlow: Task Management</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            A high-performance productivity suite designed for engineering teams, featuring real-time collaboration and automated workflow pipelines.
+                        </p>
+<div class="pt-4 border-t border-white/5 flex justify-between items-center">
+<a class="font-code-label text-code-label text-primary flex items-center gap-2 hover:gap-3 transition-all" href="#">
+                                VIEW CASE STUDY <span class="material-symbols-outlined text-[18px]">trending_flat</span>
+</a>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer">bathtub</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer">open_in_new</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group relative glass-card rounded-2xl overflow-hidden">
+<div class="aspect-video relative overflow-hidden">
+<div class="absolute inset-0 bg-surface/50 group-hover:bg-surface/10 transition-colors z-10"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="An advanced real-time analytics visualization dashboard. It showcases multiple glowing line charts and heatmaps against a deep obsidian background. The UI elements use semi-transparent glassmorphism with delicate indigo and cyan accents. High-contrast data points and professional technical labels create an atmosphere of precision and financial-grade intelligence." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuACXcVCAcF2uiumDv-mVAl6k5OF7OzLQnbKLhnDt5FCEBJ95s5febTrltsI0EYhUFhrrwCsmvuxfGwWscUOMMlfpa9spwWTi76II4dlq-dSBXEwB5pTtpMfnY4ALGQ-DICMrxAnFMw5J98pRgKIR_X2kg5eOv6utvBcD28eIxOtMqxQSXlri-fM8beS04yYUTSIyYtFr3wjN2zK2NpM3PzjR4ZMHoUjATGo9tg7vP9uIfBM4Uke_HHL')"></div>
+<div class="absolute top-4 left-4 z-20 flex gap-2">
+<span class="px-3 py-1 rounded-full bg-background/80 backdrop-blur-md font-code-label text-[10px] text-secondary border border-secondary/20">MONGODB</span>
+<span class="px-3 py-1 rounded-full bg-background/80 backdrop-blur-md font-code-label text-[10px] text-secondary border border-secondary/20">SOCKET.IO</span>
+</div>
+</div>
+<div class="p-8 space-y-4">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Pulse: Real-time Analytics</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            A data-intensive monitoring dashboard capable of processing 10k+ events per second with sub-millisecond latency.
+                        </p>
+<div class="pt-4 border-t border-white/5 flex justify-between items-center">
+<a class="font-code-label text-code-label text-secondary flex items-center gap-2 hover:gap-3 transition-all" href="#">
+                                VIEW CASE STUDY <span class="material-symbols-outlined text-[18px]">trending_flat</span>
+</a>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer">bathtub</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer">open_in_new</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-[120px] relative overflow-hidden" id="contact">
+<div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="space-y-8">
+<div class="space-y-4">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-on-surface">Let's Build <br/><span class="neo-gradient-text">Together</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        Have a complex project or a visionary idea? I'm currently open to new collaborations and engineering challenges.
+                    </p>
+</div>
+<div class="space-y-6">
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high border border-white/5 flex items-center justify-center text-primary group-hover:bg-primary/20 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<div class="font-caption text-caption text-on-surface-variant uppercase">Email Me</div>
+<div class="font-body-md text-body-md text-on-surface">hello@architectoflogic.dev</div>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high border border-white/5 flex items-center justify-center text-primary group-hover:bg-primary/20 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<div class="font-caption text-caption text-on-surface-variant uppercase">Location</div>
+<div class="font-body-md text-body-md text-on-surface">Digital Nomad | Remote Worldwide</div>
+</div>
+</div>
+</div>
+<div class="flex gap-4 pt-4">
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-lg hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-lg hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">code</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-lg hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+<div class="glass-card p-10 rounded-3xl border-primary/10">
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="font-code-label text-code-label text-on-surface-variant">Full Name</label>
+<input class="w-full bg-background border-outline-variant rounded-xl px-4 py-3 text-on-surface focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-code-label text-code-label text-on-surface-variant">Email Address</label>
+<input class="w-full bg-background border-outline-variant rounded-xl px-4 py-3 text-on-surface focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" placeholder="john@example.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-code-label text-code-label text-on-surface-variant">Your Message</label>
+<textarea class="w-full bg-background border-outline-variant rounded-xl px-4 py-3 text-on-surface focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none resize-none" placeholder="Tell me about your project..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-bold rounded-xl hover:shadow-[0_0_20px_rgba(142,213,255,0.3)] hover:bg-primary/90 transition-all flex items-center justify-center gap-2">
+                        Send Transmission <span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-12 bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-[1200px] mx-auto px-6 gap-8">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-headline-sm text-headline-sm text-on-surface font-bold">Architect of Logic</div>
+<div class="font-body-md text-body-md text-on-surface-variant">© 2024 Architect of Logic. Built with MERN Stack.</div>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-code-label text-code-label hover:opacity-80" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-code-label text-code-label hover:opacity-80" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-code-label text-code-label hover:opacity-80" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and subtle effects
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Sticky Nav highlight logic
+        window.addEventListener('scroll', () => {
+            let current = "";
+            const sections = document.querySelectorAll("section");
+            const navLinks = document.querySelectorAll("nav a");
+
+            sections.forEach((section) => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 100) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            navLinks.forEach((link) => {
+                link.classList.remove("text-primary", "font-bold", "border-b-2", "border-primary", "pb-1");
+                link.classList.add("text-on-surface-variant", "font-medium");
+                if (link.getAttribute("href").includes(current)) {
+                    link.classList.add("text-primary", "font-bold", "border-b-2", "border-primary", "pb-1");
+                    link.classList.remove("text-on-surface-variant", "font-medium");
+                }
+            });
+        });
+    </script>
+</body></html>
