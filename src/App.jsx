@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import image1 from "./assets/images/image3.png"
-import ProjectFinAi from "./assets/images/project-fin-ai.png"
+import ProjectFinAi from "./assets/images/Project-Fin-Ai.png"
 import { caseStudiesData } from "./data/caseStudiesData"
 import CaseStudyPage from "./components/CaseStudyPage"
 
