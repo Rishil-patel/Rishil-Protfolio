@@ -231,7 +231,7 @@ function App() {
                     Hi, I'm <span className="neo-gradient-text">Rishil</span>
                   </h1>
                   <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
-                    I engineer high-performance, scalable web ecosystems where technical precision meets creative intuition. Specializing in the MERN stack to deliver robust digital experiences.
+                    I build end-to-end web experiences using the MERN stack. 9+ months in, I've gone from frontend fundamentals to full-stack — and I'm just getting started.
                   </p>
                   <div className="flex flex-col sm:flex-row gap-4 pt-4">
                     <a onClick={(e) => handleLinkClick(e, "projects")} className="px-8 py-4 bg-gradient-to-r from-primary to-secondary text-on-primary font-bold rounded-lg text-center hover:shadow-[0_0_20px_rgba(142,213,255,0.4)] transition-all cursor-pointer" href="#projects">
@@ -265,13 +265,13 @@ function App() {
             <div className="md:hidden flex min-h-[795px] flex-col justify-center items-center px-6 pt-24 pb-12 hero-gradient overflow-hidden relative">
               <div className="relative z-10 text-center space-y-6 w-full reveal-on-scroll">
                 <div className="inline-block px-3 py-1 glass-card rounded-full border border-primary/30">
-                  <span className="font-code-label text-code-label text-primary">Available for Collaboration</span>
+                  <span className="font-code-label text-code-label text-primary">Actively Looking for Roles</span>
                 </div>
                 <h1 className="font-display-lg-mobile text-display-lg-mobile tracking-tight">
-                  Crafting <span className="text-primary italic">Precision</span> into the MERN Stack.
+                  Crafting <span className="text-primary italic">Experiences with</span> into the MERN Stack.
                 </h1>
                 <p className="text-on-surface-variant max-w-sm mx-auto font-body-md text-body-md">
-                  Bridging architectural logic with high-fidelity creative execution for professional web experiences.
+                  From MongoDB to React — building full-stack web apps with purpose and precision.
                 </p>
                 <div className="flex flex-col gap-4 pt-6 w-full">
                   <button onClick={(e) => handleLinkClick(e, "projects")} className="w-full py-4 bg-gradient-to-r from-primary-container to-secondary rounded-xl font-bold text-on-primary active:scale-95 transition-transform">
@@ -773,14 +773,14 @@ function App() {
                   </a>
                 </div>
               </div>
-              <div className="pt-2 flex flex-col gap-6 text-center reveal-on-scroll">
+              {/* <div className="pt-2 flex flex-col gap-6 text-center reveal-on-scroll">
                 <p className="font-code-label text-code-label text-on-surface-variant">Alternative Channels</p>
                 <div className="flex justify-center gap-8">
                   <a className="text-primary hover:opacity-80" href="#"><span className="material-symbols-outlined text-3xl">public</span></a>
                   <a className="text-primary hover:opacity-80" href="#"><span className="material-symbols-outlined text-3xl">terminal</span></a>
                   <a className="text-primary hover:opacity-80" href="#"><span className="material-symbols-outlined text-3xl">alternate_email</span></a>
                 </div>
-              </div>
+              </div> */}
             </div>
           </section>
         </>
